@@ -2,7 +2,7 @@
 <img src="https://count.getloli.com/get/@lohit-dev?theme=gelbooru-h">
 </p>
 
-# Lohith Sai
+# King Grey
 
 Hi, I'm Lohith, a backend developer from Vijayawada. I love programming and mobile apps, but most of what I build is backend, in Go, Rust and TypeScript.
 
