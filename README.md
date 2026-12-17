@@ -2,48 +2,34 @@
 <img src="https://count.getloli.com/get/@lohit-dev?theme=gelbooru-h">
 </p>
 
-<br/>
+# Lohith Sai
 
-**`$ whoami`**
+Hi, I'm Lohith, a backend developer from Vijayawada. I love programming and mobile apps, but most of what I build is backend, in Go, Rust and TypeScript.
 
-<p align="left">
-<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=28&pause=1000&color=CDD6F4&background=00000000&center=false&vCenter=true&width=600&height=50&lines=Software+Engineer;TypeScript+%C2%B7+Go+%C2%B7+Rust">
-</p>
+## Me
 
-<br/>
+I write most of my code by hand. Staying close to the software matters to me, and I don't want to slide into vibe coding. The Android apps are the one exception: AI helps there, and I read every change.
 
-**`$ cat stack.toml`**
+Away from the keyboard it's anime and manhwa, mostly. I'm [Kinggrey](https://anilist.co/user/Kinggrey/) on AniList. Movies, not really. Black Myth: Wukong is the best game I've played, and Resident Evil 2 was the first one I ever paid for myself.
 
-<p align="left">
+I'm on a MacBook now. Arch with Celestia shell was great, but I'm not giving up this battery.
 
-![TypeScript](https://img.shields.io/badge/TypeScript-1E1E2E?style=for-the-badge&logo=typescript&logoColor=89B4FA)
-![Go](https://img.shields.io/badge/Go-1E1E2E?style=for-the-badge&logo=go&logoColor=00ADD8)
-![Rust](https://img.shields.io/badge/Rust-1E1E2E?style=for-the-badge&logo=rust&logoColor=F5C2E7)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-1E1E2E?style=for-the-badge&logo=postgresql&logoColor=A6E3A1)
-![Docker](https://img.shields.io/badge/Docker-1E1E2E?style=for-the-badge&logo=docker&logoColor=89DCEB)
-![Neovim](https://img.shields.io/badge/Neovim-1E1E2E?style=for-the-badge&logo=neovim&logoColor=A6E3A1)
-![Linux](https://img.shields.io/badge/Linux-1E1E2E?style=for-the-badge&logo=linux&logoColor=CDD6F4)
+## Stack
 
-</p>
+**Languages** Go, Rust, TypeScript  
+**Server** Node.js, Express, WebSockets, REST APIs  
+**Data** PostgreSQL, MySQL, MongoDB, Redis  
+**Ship** Docker, Docker Compose, Make, AWS, Gitea  
+**Web and mobile** React, Next.js, Tailwind, React Native, Expo
 
-<br/>
+## Projects
 
-**`$ ./stats.sh --live`**
+[TravelID 2.0](https://github.com/lohit-dev/polkadot-hackathon) - Proves your document is real without showing it to anyone, only the hash goes on-chain. I led the Rust backend, and it won 3rd place and $1,000 at the Polkadot Cloud Hackathon, my first win.  
+[THORChain API](https://github.com/lohit-dev/catalog-crypto-api) - Pulls pool, earnings and swap history every hour without getting rate limited, then serves it over a documented REST API.  
+[Daichi](https://github.com/lohit-dev/Daichi) - A free, open-source anime app. If AniList goes down, it quietly switches to Kitsu and you keep watching.  
+[Poketto](https://play.google.com/store/apps/details?id=com.king_grey.pokit) - An expense tracker that needs no internet. Add a spend in seconds, see where the money went.  
+[Flow Notes](https://play.google.com/store/apps/details?id=com.king_grey.notes_app) - Offline notes with folders, pinned notes, and search that highlights what it found. 60 monthly active users.
 
-<p align="left">
-<img src="./profile/streak.svg" alt="GitHub Streak" width="49%"/>
-<img src="https://github-stats-extended.vercel.app/api?username=lohit-dev&show_icons=true&theme=catppuccin_mocha&hide_border=true&bg_color=1E1E2E&title_color=CDD6F4&text_color=CDD6F4&icon_color=F5C2E7&border_radius=8" width="49%"/>
-</p>
+## Open source
 
-<p align="left">
-<img src="https://github-stats-extended.vercel.app/api/top-langs?username=lohit-dev&langs_count=8&layout=compact&theme=catppuccin_mocha&hide_border=true&bg_color=1E1E2E&title_color=CDD6F4&text_color=CDD6F4&border_radius=8" width="49%"/>
-<img src="https://leetcard.jacoblin.cool/LohitSaidev?theme=catppuccinMocha&font=DM%20Mono&ext=heatmap&border=0&radius=8" width="49%"/>
-</p>
-
-<p align="left">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=lohit-dev&theme=github-compact&bg_color=1E1E2E&color=CDD6F4&line=F5C2E7&point=F38BA8&area=true&hide_border=true&radius=8" width="100%"/>
-</p>
-
-<br/>
-
-**`# started 2026-07-02 · consistency over intensity`**
+[driceroland/Search](https://github.com/driceroland/Search/pull/2435) - Fixed [#2367](https://github.com/driceroland/Search/issues/2367) in a macOS browser: ⌘-click a bookmark and it opens in a new tab without closing the menu. Merged.
