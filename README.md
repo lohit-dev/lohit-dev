@@ -34,4 +34,4 @@ I'm on a MacBook now. Arch with Celestia shell was great, but I'm not giving up 
 
 [driceroland/Search](https://github.com/driceroland/Search/pull/2435) - Fixed [#2367](https://github.com/driceroland/Search/issues/2367) in a macOS browser: ⌘-click a bookmark and it opens in a new tab without closing the menu. Merged.
 [driceroland/Search](https://github.com/driceroland/Search/pull/2762) - Fixed [#2702](https://github.com/driceroland/Search/issues/2702) in a macOS browser: bookmarks now scroll together with tabs when the sidebar overflows. Merged.
-[driceroland/Search](https://github.com/driceroland/Search/pull/2784) - Added an opt-in setting in a macOS browser: clicking a sidebar bookmark can reuse an existing tab instead of opening another one. Reviewing.
+[driceroland/Search](https://github.com/driceroland/Search/pull/2784) - Added an opt-in setting in a macOS browser: clicking a sidebar bookmark can reuse an existing tab instead of opening another one. Merged.
